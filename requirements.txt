@@ -1,0 +1,10 @@
+# Event & Speaker Analysis Dashboard
+# Windows-compatible versions with pre-built wheels
+
+streamlit>=1.29.0
+pandas>=2.0.0
+plotly>=5.18.0
+python-dateutil>=2.8.2
+
+# Optional: For better performance
+openpyxl>=3.1.0
